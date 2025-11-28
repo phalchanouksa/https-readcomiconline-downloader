@@ -1,0 +1,11 @@
+{
+    "image_selector": "#divImage img",
+    "title_selector": ".barTitle a",
+    "page_load_wait": 10,
+    "lazy_load_wait": 10,
+    "read_type_param": "readType=1",
+    "quality_param": "quality=hq",
+    "headless": true,
+    "window_width": 1920,
+    "window_height": 1080
+}

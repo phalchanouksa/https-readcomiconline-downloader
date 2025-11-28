@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Logs / temp
+*.log
+.DS_Store
+Thumbs.db
+
+# Selenium / webdriver downloads (if any cached locally)
+selenium_driver*/
