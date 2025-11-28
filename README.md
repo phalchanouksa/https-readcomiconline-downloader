@@ -1,11 +1,11 @@
 # ReadComicOnline Downloader
  
 <p align="center">
-  <img src="assets/logo.png" alt="ReadComicOnline Downloader logo" width="160">
+  <img src="assets/readcomiconline_site_logo.png" alt="ReadComicOnline Downloader logo" width="160">
 </p>
 
 <p align="center">
-  <img src="assets/ui-preview.png" alt="ReadComicOnline Downloader GUI preview" width="720">
+  <img src="assets/ui.png" alt="ReadComicOnline Downloader GUI preview" width="720">
 </p>
 
 Windows app to download a full comic *issue* from
